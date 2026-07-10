@@ -1,0 +1,26 @@
+{
+  "C_Cpp.intelliSenseEngine": "default",
+  "idf.espIdfPathWin": "d:\\ESP_IDF\\v5.1.2\\esp-idf",
+  "idf.pythonInstallPath": "C:\\Users\\LX\\.espressif\\tools\\idf-python\\3.11.2\\python.exe",
+  "idf.openOcdConfigs": [
+    "board/esp32-wrover-kit-3.3v.cfg"
+  ],
+  "idf.portWin": "COM10",
+  "idf.toolsPathWin": "C:\\Users\\LX\\.espressif",
+  "idf.customExtraVars": {
+    "IDF_TARGET": "esp32s3"
+},
+  "clangd.path": "C:\\Users\\LX\\.espressif\\tools\\esp-clang\\esp-19.1.2_20250312\\esp-clang\\bin\\clangd.exe",
+  "clangd.arguments": [
+    "--background-index",
+    "--query-driver=C:\\Users\\LX\\.espressif\\tools\\xtensa-esp-elf\\esp-14.2.0_20241119\\xtensa-esp-elf\\bin\\xtensa-esp32s3-elf-gcc.exe",
+    "--compile-commands-dir=d:\\CODE\\ESP32-IDE\\01_led\\build"
+  ],
+  "files.associations": {
+    "gpio.h": "c"
+},
+"python-envs.defaultEnvManager": "ms-python.python:conda",
+"python-envs.defaultPackageManager": "ms-python.python:conda",
+"python-envs.pythonProjects": [],
+"idf.currentSetup": "d:\\ESP_IDF\\v5.1.2\\esp-idf"
+}
